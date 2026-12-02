@@ -2,7 +2,7 @@
 
 mod d1;
 // mod d11;
-// mod d2;
+mod d2;
 // mod d3;
 // mod d4;
 // mod d5;
@@ -13,11 +13,11 @@ mod d1;
 
 fn main() {
     // D1
-    println!("d1p1: {}", d1::p1(include_str!("d1/d1.txt")));
-    println!("d1p2: {}", d1::p2(include_str!("d1/d1.txt")));
+    // println!("d1p1: {}", d1::p1(include_str!("d1/d1.txt")));
+    // println!("d1p2: {}", d1::p2(include_str!("d1/d1.txt")));
 
     // D2
-    // println!("d2p1: {}", d2::p1(include_str!("d2/d2.txt")));
+    println!("d2p1: {}", d2::p1(include_str!("d2/d2.txt")));
     // println!("d2p2: {}", d2::p2(include_str!("d2/d2.txt")));
 
     // D3
